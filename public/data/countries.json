@@ -1,0 +1,65 @@
+{
+  "ETH": {
+    "name": "Ethiopia",
+    "amharic": "ኢትዮጵያ",
+    "color": "#144b6e",
+    "default": true,
+    "group": "core"
+  },
+  "KEN": {
+    "name": "Kenya",
+    "amharic": "ኬንያ",
+    "color": "#1f8a70",
+    "default": true,
+    "group": "core"
+  },
+  "RWA": {
+    "name": "Rwanda",
+    "amharic": "ሩዋንዳ",
+    "color": "#4f6bed",
+    "default": true,
+    "group": "core"
+  },
+  "TZA": {
+    "name": "Tanzania",
+    "amharic": "ታንዛኒያ",
+    "color": "#d97724",
+    "default": true,
+    "group": "core"
+  },
+  "UGA": {
+    "name": "Uganda",
+    "amharic": "ዩጋንዳ",
+    "color": "#8b5cf6",
+    "default": false,
+    "group": "core"
+  },
+  "DJI": {
+    "name": "Djibouti",
+    "amharic": "ጅቡቲ",
+    "color": "#0284c7",
+    "default": false,
+    "group": "horn"
+  },
+  "SDN": {
+    "name": "Sudan",
+    "amharic": "ሱዳን",
+    "color": "#b45309",
+    "default": false,
+    "group": "horn"
+  },
+  "SOM": {
+    "name": "Somalia",
+    "amharic": "ሶማሊያ",
+    "color": "#0d9488",
+    "default": false,
+    "group": "horn"
+  },
+  "BDI": {
+    "name": "Burundi",
+    "amharic": "ቡሩንዲ",
+    "color": "#64748b",
+    "default": false,
+    "group": "eac"
+  }
+}

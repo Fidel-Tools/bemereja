@@ -1,0 +1,125 @@
+{
+  "datasets": [
+    {
+      "id": "worldbank-east-africa",
+      "title": "World Bank World Development Indicators (Ethiopia & East Africa)",
+      "provider": "The World Bank",
+      "api_url": "https://api.worldbank.org/v2/country/{iso3}/indicator/{code}",
+      "license": "CC BY 4.0",
+      "license_url": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "downloaded_at": "2026-12-07",
+      "year_range": "2000-2025",
+      "indicator_count": 24,
+      "notes": "Official development indicators for Ethiopia and East African neighbors. Years without published survey data are left blank."
+    },
+    {
+      "id": "360data-institutions-budget",
+      "title": "Ethiopian Banks Financial Statements & Federal Budget (360 Data)",
+      "provider": "360 Data / Audited Bank Statements / Ministry of Finance / UNICEF",
+      "api_url": "https://data.360ground.com/",
+      "license": "Check original documents & reuse terms before publishing",
+      "license_url": "https://data.360ground.com/methodology/",
+      "downloaded_at": "2026-12-07",
+      "year_range": "2010EC\u20132019EC",
+      "indicator_count": 38,
+      "notes": "Company figures re-present audited statements, annual reports, and prospectuses via data.360ground.com. Budget figures are proclaimed/approved totals; 2019 EC is converted at ~160.8 ETB/USD and prior years use NBE FY-end rates."
+    },
+    {
+      "id": "faostat-owid-agriculture",
+      "title": "Ethiopian Crop Production & Cereal Yields (FAOSTAT via OWID & World Bank)",
+      "provider": "FAO / Our World in Data / The World Bank",
+      "api_url": "https://ourworldindata.org/agricultural-production",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "downloaded_at": "2026-12-07",
+      "year_range": "2000-2024",
+      "indicator_count": 8,
+      "notes": "Production (thousand tonnes) for maize, wheat, barley, green coffee, and sesame seed, plus cereal yield (kg/ha) compared across East Africa."
+    },
+    {
+      "id": "gadm-ess-dhs-regions",
+      "title": "Ethiopia Regional Boundaries & Indicators (GADM 4.1, ESS & DHS)",
+      "provider": "GADM / Ethiopian Statistics Service / DHS Program",
+      "api_url": "https://geodata.ucdavis.edu/gadm/gadm4.1/json/gadm41_ETH_1.json",
+      "license": "Academic & Non-Commercial Open Data",
+      "license_url": "https://gadm.org/license.html",
+      "downloaded_at": "2026-12-07",
+      "year_range": "2019-2024",
+      "indicator_count": 5,
+      "notes": "11 canonical ADM1 boundaries paired with ESS population projections and DHS regional health, literacy, electricity, and urbanization indicators."
+    },
+    {
+      "id": "openmeteo-ethiopia-climate",
+      "title": "Ethiopian City Rainfall & Temperature (2000\u20132024)",
+      "provider": "Open-Meteo (ERA5 Reanalysis)",
+      "api_url": "https://archive-api.open-meteo.com/v1/archive",
+      "license": "CC BY 4.0",
+      "license_url": "https://open-meteo.com/en/terms",
+      "downloaded_at": "2026-12-07",
+      "year_range": "2000-2024",
+      "indicator_count": 2,
+      "notes": "Daily precipitation_sum and temperature_2m_mean (2000\u20132024) aggregated to monthly totals, 25-year normals, and Kiremt (Jun\u2013Sep) totals for 6 Ethiopian cities."
+    },
+    {
+      "id": "owid-ethiopia-energy",
+      "title": "Energy & Electricity Mix (Our World in Data & World Bank Access)",
+      "provider": "Our World in Data / Ember / The World Bank",
+      "api_url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "downloaded_at": "2026-12-07",
+      "year_range": "2000-2024",
+      "indicator_count": 9,
+      "notes": "Electricity generation by source (TWh), renewable share, per-capita kWh, and World Bank urban/rural electricity access."
+    },
+    {
+      "id": "uncomtrade-ethiopia-trade",
+      "title": "Ethiopia Trade, Top Exports & Partners (UN Comtrade 2023 & World Bank)",
+      "provider": "UN Comtrade / The World Bank",
+      "api_url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+      "license": "UN Open Data / CC BY 4.0",
+      "license_url": "https://comtradeplus.un.org/",
+      "downloaded_at": "2026-12-07",
+      "year_range": "2000-2024",
+      "indicator_count": 4,
+      "notes": "Annual merchandise and goods/services exports & imports (2000\u20132024), plus 2023 HS2 commodity and bilateral partner breakdown."
+    },
+    {
+      "id": "worldbank-health-education",
+      "title": "Health & Education Snapshot (Ethiopia vs East Africa Average)",
+      "provider": "The World Bank / WHO / UNICEF / UNESCO UIS",
+      "api_url": "https://api.worldbank.org/v2/country/{iso3}/indicator/{code}",
+      "license": "CC BY 4.0",
+      "license_url": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "downloaded_at": "2026-12-07",
+      "year_range": "2000-2024",
+      "indicator_count": 9,
+      "notes": "Child/maternal survival, immunization, enrollment, and literacy indicators for Ethiopia compared with the unweighted 4-peer East Africa average (KEN, RWA, TZA, UGA)."
+    },
+    {
+      "id": "worldbank-nbe-birr",
+      "title": "Ethiopian Birr Exchange Rate & Consumer Price Inflation (1990\u20132025)",
+      "provider": "The World Bank / National Bank of Ethiopia",
+      "api_url": "https://api.worldbank.org/v2/country/ETH/indicator/PA.NUS.FCRF",
+      "license": "CC BY 4.0",
+      "license_url": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "downloaded_at": "2026-12-07",
+      "year_range": "1990-2025",
+      "indicator_count": 2,
+      "notes": "Annual official average ETB/USD and annual CPI inflation (1990\u20132025), paired with documented 2024 post-float monthly indicative milestones."
+    },
+    {
+      "id": "worldbank-population-pyramid",
+      "title": "World Bank Population Estimates & Projections (Ethiopia Age Cohorts)",
+      "provider": "The World Bank (UN WPP-aligned)",
+      "api_url": "https://api.worldbank.org/v2/country/ETH/indicator/{code}?source=40",
+      "license": "CC BY 4.0",
+      "license_url": "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "downloaded_at": "2026-12-07",
+      "year_range": "1960-2050",
+      "indicator_count": 39,
+      "notes": "17 five-year male and female age cohorts (1960\u20132050). Years after 2024 are UN/World Bank medium-variant projections."
+    }
+  ],
+  "updated_at": "2026-12-07"
+}
